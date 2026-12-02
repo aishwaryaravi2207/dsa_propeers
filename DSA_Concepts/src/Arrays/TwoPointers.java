@@ -137,4 +137,8 @@ public class TwoPointers {
         }
         return res;
     }
+
+    public int findUnsortedSubarray(int[] nums) {
+        return 0;
+    }
 }
